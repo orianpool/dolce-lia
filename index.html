@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dolce Lia - כל ביס הוא אהבה</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap');
+
+    /* רקע האתר עם לוגו חזור */
+    body {
+      margin: 0;
+      font-family: 'Heebo', sans-serif;
+      color: #4a2e1c;
+      text-align: center;
+      background-color: #fffaf7;
+      background-image: url('https://i.imgur.com/rhGNkT0.jpeg');
+      background-repeat: repeat; /* Pattern חזרתי */
+      background-position: center;
+      background-size: 150px 150px; /* גודל מתאים לכל המסכים */
+      position: relative;
+    }
+
+    /* overlay חצי שקוף למניעת עומס על הטקסט */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(255, 250, 247, 0.85);
+      z-index: -1;
+    }
+
+    header {
+      padding: 30px 20px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 2.4em;
+      font-family: 'Heebo', sans-serif;
+      margin: 0;
+      color: #3a1f0f;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin: 8px 0 0;
+      color: #6b4a36;
+    }
+
+    .cakes-section {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cake {
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      background-color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    .cake img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .cake:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    }
+
+    .cake:hover img {
+      transform: scale(1.05);
+    }
+
+    .cake-info {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0,0,0,0.45);
+      backdrop-filter: blur(4px);
+      color: #fff;
+      opacity: 0;
+      padding: 12px;
+      font-size: 0.95em;
+      border-radius: 0 0 20px 20px;
+      transition: opacity 0.3s ease;
+    }
+
+    .cake:hover .cake-info {
+      opacity: 1;
+    }
+
+    footer {
+      background-color: rgba(248, 232, 221, 0.9);
+      padding: 20px;
+      color: #5a3924;
+      font-size: 0.9em;
+    }
+
+    /* רספונסיביות */
+    @media (max-width: 768px) {
+      .cakes-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      body {
+        background-size: 120px 120px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .cakes-section {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+      body {
+        background-size: 100px 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dolce Lia</h1>
+    <p>כל ביס הוא אהבה</p>
+  </header>
+
+  <section class="cakes-section">
+    <div class="cake">
+      <img src="Dolce_Lia_Cake_4.png" alt="עוגת שוקולד">
+      <div class="cake-info">עוגת שוקולד עשירה ונימוחה</div>
+    </div>
+
+    <div class="cake">
+      <img src="Dolce_Lia_Cake_2.png" alt="טירמיסו">
+      <div class="cake-info">טירמיסו קלאסי בטעם איטלקי אמיתי</div>
+    </div>
+
+    <div class="cake">
+      <img src="Dolce_Lia_Cake_3.png" alt="עוגת נפוליאון">
+      <div class="cake-info">עוגת נפוליאון במרקם עלים קריספיים וקרם עדין</div>
+    </div>
+
+    <div class="cake">
+      <img src="Dolce_Lia_Cake_5.png" alt="עוגת סולת תפוזים">
+      <div class="cake-info">עוגת סולת תפוזים ביתית ועסיסית</div>
+    </div>
+
+    <div class="cake">
+      <img src="Dolce_Lia_Cake_1.png" alt="עוגת גבינה ופירות יער">
+      <div class="cake-info">עוגת גבינה רכה ומתוקה עם פירות יער</div>
+    </div>
+
+    <div class="cake">
+      <img src="Dolce_Lia_Cake_6.png" alt="עוגת גבינה ותות">
+      <div class="cake-info">עוגת גבינה בציפוי ריבת תות ביתית</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Dolce Lia - כל הזכויות שמורות</p>
+    <p>שעות פתיחה: א'-ה' 08:00-20:00 | ו' 08:00-14:00</p>
+  </footer>
+</body>
+</html>
